@@ -1,6 +1,6 @@
 https://github.com/docker-scripts/sshtunnels
 
-### Installing
+### Installation
 
     ds pull sshtunnels
     ds init sshtunnels @ssht
