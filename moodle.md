@@ -1,3 +1,5 @@
+https://github.com/docker-scripts/moodle
+
 ### Installing Moodle
 
     ds pull moodle
@@ -9,6 +11,7 @@
     ds create
     ds config
 
-    ds @wsproxy domains-add moodle1-example-org moodle1.example.org
-    ds @wsproxy get-ssl-cert user@example.org moodle1.example.org --test
-    ds @wsproxy get-ssl-cert user@example.org moodle1.example.org
+### Add to wsproxy https://github.com/docker-scripts/wsproxy
+    ds wsproxy add
+    ds wsproxy ssl-cert --test
+    ds wsproxy ssl-cert
