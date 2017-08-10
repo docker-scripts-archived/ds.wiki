@@ -1,7 +1,7 @@
 Applications:
-- [[Web Server Proxy|wsproxy]]
-- [[Moodle|moodle]]
-- [[ShelInABox|shellinabox]]
-- [[SchoolTool|schooltool]]
+- [[wsproxy]]
+- [[moodle]]
+- [[shellinabox]]
+- [[schooltool]]
 - [[sshtunnels]]
 - [[bind9]]
