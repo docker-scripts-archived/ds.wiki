@@ -15,3 +15,16 @@
     ds wsproxy add
     ds wsproxy ssl-cert --test
     ds wsproxy ssl-cert
+
+### Other commands
+
+    backup [-d | --data]
+        Backup the Moodle database and config file.
+        With option -d, the data directory is included in the backup as well.
+
+    restore <backup-file.tgz>
+        Restore Moodle from the given backup file.
+
+    upgrade
+        Upgrade to the latest version of Moodle.
+
