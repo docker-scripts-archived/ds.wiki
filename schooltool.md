@@ -1,4 +1,4 @@
-### Installing SchoolTool
+### Installing SchoolTool (https://github.com/docker-scripts/schooltool)
 
     ds pull schooltool
     ds init schooltool @school1
@@ -9,7 +9,13 @@
     ds create
     ds config
 
-    source ds cd @wsproxy
-    ds domains-add school1-example-org school1.example.org
-    ds get-ssl-cert user@example.org school1.example.org --test
-    ds get-ssl-cert user@example.org school1.example.org
+### Add to wsproxy (https://github.com/docker-scripts/wsproxy)
+
+    ds wsproxy add
+    ds wsproxy ssl-cert --test
+    ds wsproxy ssl-cert
+
+### Other commands
+
+    ds backup
+    ds restore
