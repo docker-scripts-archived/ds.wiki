@@ -1,4 +1,4 @@
-### Installing ShellInABox
+### Installing ShellInABox (https://github.com/docker-scripts/shellinabox)
 
     ds pull shellinabox
     ds init shellinabox @shell1
@@ -9,7 +9,8 @@
     ds create
     ds config
 
-    source ds cd @wsproxy
-    ds domains-add shell1-example-org shell1.example.org
-    ds get-ssl-cert user@example.org shell1.example.org --test
-    ds get-ssl-cert user@example.org shell1.example.org
+### Add to wsproxy (https://github.com/docker-scripts/wsproxy)
+
+    ds wsproxy add
+    ds wsproxy ssl-cert --test
+    ds wsproxy ssl-cert
