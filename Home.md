@@ -5,7 +5,7 @@
     - https://docs.docker.com/get-started/
     - https://docs.docker.com/get-started/part2
 
-1. Read the README, man-page and wiki:
+1. Read the README and man-page:
     - https://github.com/docker-scripts/ds#dockerscripts
     - https://docker-scripts.github.io/ds/man/
 
